@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "question": "What is the capital of France?",
+    "options": ["Berlin", "Madrid", "Paris", "Rome"],
+    "answer_index": 2,
+    "explanation": "Paris is the capital and most populous city of France."
+  },
+  {
+    "id": 2,
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "answer_index": 1,
+    "explanation": "Mars is often called the 'Red Planet' because of its reddish appearance."
+  },
+  {
+    "id": 3,
+    "question": "What is 7 × 8?",
+    "options": ["54", "56", "58", "48"],
+    "answer_index": 1,
+    "explanation": "7 times 8 equals 56."
+  },
+  {
+    "id": 4,
+    "question": "Who wrote 'Romeo and Juliet'?",
+    "options": ["Charles Dickens", "William Shakespeare", "Mark Twain", "Leo Tolstoy"],
+    "answer_index": 1,
+    "explanation": "Romeo and Juliet was written by William Shakespeare."
+  },
+  {
+    "id": 5,
+    "question": "What gas do plants absorb from the atmosphere?",
+    "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+    "answer_index": 2,
+    "explanation": "Plants take in carbon dioxide for photosynthesis."
+  },
+  {
+    "id": 6,
+    "question": "Which language is primarily used for Android app development?",
+    "options": ["Kotlin", "Swift", "JavaScript", "Ruby"],
+    "answer_index": 0,
+    "explanation": "Kotlin (and Java) are the primary languages for native Android development."
+  },
+  {
+    "id": 7,
+    "question": "H2O is the chemical formula for what?",
+    "options": ["Salt", "Water", "Hydrogen Peroxide", "Oxygen"],
+    "answer_index": 1,
+    "explanation": "H2O is water: two hydrogen atoms and one oxygen atom."
+  },
+  {
+    "id": 8,
+    "question": "What is 12 divided by 3?",
+    "options": ["3", "4", "6", "9"],
+    "answer_index": 1,
+    "explanation": "12 divided by 3 equals 4."
+  },
+  {
+    "id": 9,
+    "question": "Which organ pumps blood through the human body?",
+    "options": ["Lungs", "Liver", "Heart", "Kidneys"],
+    "answer_index": 2,
+    "explanation": "The heart pumps blood through the circulatory system."
+  },
+  {
+    "id": 10,
+    "question": "Which is a programming language developed by Google?",
+    "options": ["Python", "Dart", "Perl", "PHP"],
+    "answer_index": 1,
+    "explanation": "Dart is developed by Google and used with Flutter."
+  }
+]
